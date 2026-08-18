@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Keep these directories, but ignore experimental data and generated results.
+data/*
+!data/.gitkeep
+output/*
+!output/.gitkeep
